@@ -1,0 +1,28 @@
+:root{color-scheme:light dark;--nen:#f7f0e1;--muc:#2e241c;--nhat:#6b5c4c;--son:#a52a1c;--vach:#dfd0b3;--danh:#ffe08a}
+@media (prefers-color-scheme:dark){:root{--nen:#13201f;--muc:#f1e8d6;--nhat:#b9ad99;--son:#f0a08c;--vach:#33443f;--danh:#6b5200}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--nen);color:var(--muc);font:1.0625rem/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+header{background:#8f1f14;color:#fade96}
+nav,main,footer{max-width:42rem;margin:0 auto;padding-inline:1.25rem}
+nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:3.5rem}
+.ten,h1,h2,summary{font-family:ui-serif,"New York","Noto Serif",Georgia,serif}
+.ten{font-size:1.125rem;font-weight:700}
+nav a{color:inherit;padding:.75rem 0;white-space:nowrap}
+.dam{height:clamp(9rem,26vw,17rem);background:#5f8f86 url(dam-sen.jpg) center 62%/cover}
+main{padding-block:2.25rem 1rem}
+h1{font-size:clamp(1.9rem,6vw,2.6rem);line-height:1.2;margin:0 0 .75rem;color:var(--son);text-wrap:balance}
+.mo{font-size:1.2rem;line-height:1.5;margin:0 0 .5rem;text-wrap:pretty}
+.ngay{color:var(--nhat);margin:0}
+h2{font-size:1.3rem;line-height:1.3;margin:2.25rem 0 .5rem}
+p{margin:0 0 .85rem}
+ul{margin:0 0 .85rem;padding-left:1.25rem}
+li{margin-bottom:.35rem}
+main a,footer a{color:var(--son);text-underline-offset:.2em}
+a:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+mark{background:var(--danh);color:inherit;padding:.1em .3em}
+.mo+details{margin-top:1.75rem;border-top:1px solid var(--vach)}
+details{border-bottom:1px solid var(--vach)}
+summary{cursor:pointer;font-size:1.15rem;font-weight:600;line-height:1.4;padding:.9rem 0}
+details p{padding-bottom:.35rem}
+footer{padding-block:1.5rem 3rem}
